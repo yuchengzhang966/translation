@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+
+# Editor directories and files
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+env/
+venv/
+ENV/
+.env
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+.pnp/
+.pnp.js
+dist/
+build/
+*.tgz
+
+# Translation artifacts (compiled)
+*.mo
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Archives and packages
+*.zip
+*.tar.gz
+*.rar
+
+# Misc
+Thumbs.db

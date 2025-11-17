@@ -4,7 +4,8 @@ import chromadb
 from chromadb.utils import embedding_functions
 from openai import OpenAI
 import os
-
+from dotenv import load_dotenv
+load_dotenv()
 # ===== Setup =====
 EMBED_MODEL = "text-embedding-3-small"    # or deepseek embedding model when they release one
 MODEL = "deepseek-chat"
@@ -97,3 +98,4 @@ Answer in a concise and accurate way.
     )
 
     return response.choices[0].message.content
+

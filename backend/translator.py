@@ -256,6 +256,7 @@ output ONLY the translated text and NOTHING else.
 def translate_document(
     lang: str,
     text: str,
+    model: str = "deepseek-chat",    # <-- add this
     max_chars: int = 3000,
     overlap_chars: int = 300,
     glossary: Dict[str, str] = None,
